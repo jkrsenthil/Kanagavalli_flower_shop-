@@ -253,11 +253,68 @@
       font-weight: 700;
     }
     @media (max-width: 480px) {
-      nav { gap: 12px; }
-      .hero { padding: 50px 16px; }
-      section { padding: 38px 14px; }
-      .product img { height: 190px; }
-    }
+  header#home {
+    padding: 16px 12px 18px;
+  }
+
+  .emblem {
+    width: 72px;
+    height: 72px;
+    margin: 0 auto 8px;
+  }
+
+  .header-logo {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    border-radius: 50%;
+  }
+
+  .brand {
+    font-size: clamp(25px, 7vw, 34px);
+    line-height: 1.1;
+    margin: 0;
+  }
+
+  .brand-sub {
+    margin-top: 4px;
+    font-size: 11px;
+    letter-spacing: 3px;
+  }
+
+  .tagline {
+    margin: 8px 0 0;
+    font-size: 13px;
+  }
+
+  header#home > div[style] {
+    margin-top: 5px !important;
+    font-size: 11px !important;
+  }
+
+  nav {
+    gap: 10px;
+    padding: 10px 8px;
+  }
+
+  nav a {
+    font-size: 13px;
+  }
+
+  .hero {
+    padding: 42px 16px;
+  }
+
+  section {
+    padding: 32px 14px;
+  }
+
+  .product img {
+    height: 180px;
+  }
+}
+
  .header-logo {
   width: 100%;
   height: 100%;
