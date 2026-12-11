@@ -258,6 +258,25 @@
       section { padding: 38px 14px; }
       .product img { height: 190px; }
     }
+ .header-logo {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 50%;
+  display: block;
+}
+
+.emblem {
+  width: 90px;
+  height: 90px;
+  margin: 0 auto 10px;
+  border: 2px solid var(--gold);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  box-shadow: 0 0 12px #e7c77e55;
+}
   </style>
 </head>
 <body>
@@ -265,7 +284,12 @@
   <div class="topbar">✿ Palamedu, Madurai · Store Pickup & Home Delivery ✿</div>
 
   <header id="home">
-    <div class="emblem" aria-label="Floral emblem">❀</div>
+    <div class="emblem">
+  <img
+    src="jkr-kanagavalli-logo.png"
+    alt="JKR Kanagavalli Flower Shop Logo"
+    class="header-logo">
+    </div>
     <h1 class="brand">KANAGAVALLI</h1>
     <div class="brand-sub">FLOWER SHOP</div>
     <p class="tagline">மலர்களின் மணம் • உங்கள் விழாவின் மகிழ்ச்சி</p>
