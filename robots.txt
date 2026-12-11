@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://jkrsenthil.github.io/Kanagavalli_flower_shop-/sitemap.xml
