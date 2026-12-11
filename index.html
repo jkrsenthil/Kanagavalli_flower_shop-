@@ -2,314 +2,482 @@
 <!DOCTYPE html>
 <html lang="ta">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#321022">
-<title>Kanagavalli Flower Shop</title>
-<meta name="description" content="திருமண மாலைகள், மல்லிகை, வளைகாப்பு மாலைகள் மற்றும் மலர் அலங்காரம். WhatsApp மூலம் ஆர்டர் செய்யுங்கள்.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#5A1427">
 
-<style>
-:root {
-  --wine: #351226;
-  --wine2: #54203d;
-  --gold: #dfbd78;
-  --cream: #fff8ed;
-  --text: #392b2c;
-}
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body {
-  margin: 0;
-  background: var(--cream);
-  color: var(--text);
-  font-family: Arial, "Noto Sans Tamil", sans-serif;
-  line-height: 1.7;
-}
-header {
-  background: var(--wine);
-  color: var(--gold);
-  text-align: center;
-  padding: 25px 12px;
-  border-bottom: 2px solid var(--gold);
-}
-.logo { font: 30px Georgia, serif; letter-spacing: 2px; }
-header p { color: #fff0d5; margin: 5px 0; }
-nav {
-  display: flex;
-  justify-content: center;
-  gap: 20px;
-  flex-wrap: wrap;
-  background: #f4e6cb;
-  padding: 12px;
-}
-nav a { color: var(--wine); text-decoration: none; font-weight: bold; }
-.hero {
-  padding: 55px 18px;
-  text-align: center;
-  color: white;
-  background: linear-gradient(#351226cf,#351226b8),
-  url("https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1200&q=80") center/cover;
-}
-.hero h2 { font: 36px Georgia,serif; color: var(--gold); }
-.hero p { max-width: 550px; margin: auto; }
-section { padding: 35px 16px; max-width: 1050px; margin: auto; }
-h2 { color: var(--wine); }
-.section-title { text-align: center; }
-.muted { color: #76665f; font-size: 14px; }
-.grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(min(100%,220px),1fr));
-  gap: 17px;
-}
-.card {
-  background: white;
-  border: 1px solid #e4d1a9;
-  border-radius: 10px;
-  overflow: hidden;
-}
-.card img { width: 100%; height: 185px; object-fit: cover; display: block; }
-.card-content { padding: 14px; }
-.card h3 { color: var(--wine); margin: 0 0 5px; }
-button, .btn {
-  background: var(--gold);
-  color: var(--wine);
-  border: 0;
-  border-radius: 5px;
-  padding: 11px 14px;
-  font-weight: bold;
-  cursor: pointer;
-  text-decoration: none;
-  display: inline-block;
-}
-.card button { width: 100%; margin-top: 10px; }
-form {
-  background: white;
-  border: 1px solid #e4d1a9;
-  border-radius: 12px;
-  padding: 20px;
-}
-label { display: block; font-weight: bold; margin-top: 12px; }
-input, select, textarea {
-  width: 100%;
-  padding: 12px;
-  margin-top: 5px;
-  border: 1px solid #cdbb9d;
-  border-radius: 5px;
-  background: #fffdf8;
-  font: inherit;
-}
-input[type="radio"] { width: auto; }
-.radio-label { display: inline-block; margin-right: 12px; font-weight: normal; }
-.note { font-size: 13px; color: #716159; }
-.full { width: 100%; margin-top: 18px; }
-footer {
-  background: var(--wine);
-  color: #fff0d5;
-  text-align: center;
-  padding: 25px;
-}
-footer strong { color: var(--gold); }
-</style>
+  <title>Kanagavalli Flower Shop | JKR Groups</title>
+  <meta name="description" content="Kanagavalli Flower Shop, Palamedu, Madurai. திருமண மாலைகள், நிச்சயதார்த்த மாலைகள், மல்லிகை பூச்சரங்கள் மற்றும் மலர் அலங்காரங்களுக்கு WhatsApp மூலம் ஆர்டர் செய்யுங்கள்.">
+  <meta name="keywords" content="Kanagavalli Flower Shop, flower shop Palamedu, wedding garlands Madurai, jasmine flowers, திருமண மாலை, மல்லிகை பூச்சரம்">
+  <meta property="og:title" content="Kanagavalli Flower Shop">
+  <meta property="og:description" content="மலர்களின் மணம் • உங்கள் விழாவின் மகிழ்ச்சி">
+  <meta property="og:type" content="website">
+
+  <style>
+    :root {
+      --wine: #5a1427;
+      --wine-dark: #310914;
+      --gold: #e7c77e;
+      --cream: #fff9ef;
+      --text: #35242a;
+      --muted: #786970;
+      --white: #ffffff;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: system-ui, "Noto Sans Tamil", sans-serif;
+      background: var(--cream);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    a { text-decoration: none; }
+    .topbar {
+      padding: 8px 14px;
+      text-align: center;
+      background: var(--wine-dark);
+      color: var(--gold);
+      font-size: 13px;
+    }
+    header {
+      background: var(--wine);
+      color: white;
+      text-align: center;
+      padding: 28px 16px 22px;
+      border-bottom: 3px solid var(--gold);
+    }
+    .emblem {
+      width: 76px;
+      height: 76px;
+      margin: auto auto 10px;
+      border: 2px solid var(--gold);
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      color: var(--gold);
+      font-family: Georgia, serif;
+      font-size: 38px;
+      box-shadow: 0 0 0 5px #ffffff0d;
+    }
+    .brand {
+      margin: 0;
+      color: var(--gold);
+      font-family: Georgia, serif;
+      font-size: clamp(25px, 6vw, 40px);
+      letter-spacing: 2px;
+      line-height: 1.2;
+    }
+    .brand-sub {
+      letter-spacing: 5px;
+      font-size: 12px;
+      margin-top: 8px;
+    }
+    .tagline { margin: 12px 0 0; font-size: 14px; }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      flex-wrap: wrap;
+      padding: 12px;
+      background: #fff;
+      border-bottom: 1px solid #eadfcf;
+    }
+    nav a { color: var(--wine); font-size: 14px; font-weight: 650; }
+    .hero {
+      padding: 65px 18px;
+      text-align: center;
+      color: white;
+      background:
+        linear-gradient(#310914c9, #310914d9),
+        url("https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1600&q=85")
+        center/cover;
+    }
+    .eyebrow {
+      color: var(--gold);
+      letter-spacing: 3px;
+      font-size: 11px;
+      font-weight: 700;
+    }
+    h2 {
+      color: var(--wine);
+      font-family: Georgia, serif;
+      font-size: clamp(27px, 5vw, 36px);
+      line-height: 1.3;
+      margin: 8px 0 12px;
+    }
+    .hero h2 {
+      color: white;
+      font-size: clamp(36px, 8vw, 58px);
+      margin: 12px 0;
+    }
+    .hero p { max-width: 600px; margin: 0 auto 24px; }
+    .btn {
+      display: inline-block;
+      padding: 12px 20px;
+      border-radius: 6px;
+      font-weight: 700;
+      margin: 5px;
+      cursor: pointer;
+      border: 1px solid var(--gold);
+    }
+    .btn-gold { background: var(--gold); color: var(--wine-dark); }
+    .btn-outline { color: white; border-color: white; }
+    section { padding: 48px 16px; scroll-margin-top: 15px; }
+    .section-head { text-align: center; margin: 0 auto 28px; }
+    .section-head p { color: var(--muted); margin: 6px 0; }
+    .products {
+      max-width: 1050px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+      gap: 20px;
+    }
+    .product {
+      background: white;
+      border: 1px solid #eee1d5;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 5px 20px #4a18200b;
+    }
+    .product img {
+      display: block;
+      width: 100%;
+      height: 210px;
+      object-fit: cover;
+      background: #eee;
+    }
+    .product-body { padding: 17px; }
+    .product h3 { color: var(--wine); margin: 0 0 7px; font-size: 19px; }
+    .product p { color: var(--muted); font-size: 14px; min-height: 48px; }
+    .price-note { color: #785526; font-size: 13px; font-weight: 700; }
+    .product .btn { margin: 10px 0 0; width: 100%; text-align: center; }
+    .about {
+      background: #f5eadb;
+      text-align: center;
+    }
+    .about-inner { max-width: 750px; margin: auto; }
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 9px;
+      margin-top: 20px;
+    }
+    .chip {
+      border: 1px solid #d9bd86;
+      border-radius: 30px;
+      padding: 7px 12px;
+      color: var(--wine);
+      font-size: 13px;
+      background: #fffaf2;
+    }
+    .order-section { background: white; }
+    .order-form {
+      max-width: 620px;
+      margin: auto;
+      padding: 22px;
+      border: 1px solid #eadfcf;
+      border-radius: 12px;
+      background: var(--cream);
+    }
+    label { display: block; font-weight: 650; margin: 12px 0 5px; }
+    input, select, textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #d9c9bf;
+      border-radius: 6px;
+      background: white;
+      color: var(--text);
+      font: inherit;
+      font-size: 16px;
+    }
+    textarea { min-height: 90px; resize: vertical; }
+    .order-form button { width: 100%; margin: 18px 0 0; font: inherit; }
+    .contact {
+      text-align: center;
+      background: var(--wine);
+      color: white;
+    }
+    .contact h2 { color: var(--gold); }
+    .contact p { margin: 7px 0; }
+    .contact a:not(.btn) { color: var(--gold); }
+    footer {
+      text-align: center;
+      background: var(--wine-dark);
+      color: #f8e9d1;
+      padding: 22px 15px;
+      font-size: 13px;
+    }
+    footer a { color: var(--gold); }
+    .float-wa {
+      position: fixed;
+      right: 16px;
+      bottom: 16px;
+      z-index: 10;
+      background: #168b51;
+      color: white;
+      padding: 12px 16px;
+      border-radius: 40px;
+      box-shadow: 0 4px 18px #0003;
+      font-weight: 700;
+    }
+    @media (max-width: 480px) {
+      nav { gap: 12px; }
+      .hero { padding: 50px 16px; }
+      section { padding: 38px 14px; }
+      .product img { height: 190px; }
+    }
+  </style>
 </head>
-
 <body>
 
-<header>
-  <div style="font-size:32px">✿</div>
-  <div class="logo">KANAGAVALLI</div>
-  <div>F L O W E R &nbsp; S H O P</div>
-  <p>மலர்களின் மணம் • உங்கள் விழாவின் மகிழ்ச்சி</p>
-</header>
+  <div class="topbar">✿ Palamedu, Madurai · Store Pickup & Home Delivery ✿</div>
 
-<nav>
-  <a href="#home">முகப்பு</a>
-  <a href="#products">மலர் வகைகள்</a>
-  <a href="#order">ஆர்டர் செய்ய</a>
-  <a href="#contact">தொடர்பு</a>
-</nav>
+  <header id="home">
+    <div class="emblem" aria-label="Floral emblem">❀</div>
+    <h1 class="brand">KANAGAVALLI</h1>
+    <div class="brand-sub">FLOWER SHOP</div>
+    <p class="tagline">மலர்களின் மணம் • உங்கள் விழாவின் மகிழ்ச்சி</p>
+    <div style="color:var(--gold);font-size:12px;margin-top:8px">
+      A JKR GROUPS BRAND
+    </div>
+  </header>
 
-<div class="hero" id="home">
-  <p>PREMIUM FLORAL COLLECTION</p>
-  <h2>உங்கள் விழாவிற்கு மலர்களின் அழகு</h2>
-  <p>திருமண மாலைகள், மல்லிகை, வளைகாப்பு மற்றும் அனைத்து மலர் அலங்காரங்களுக்கும் எங்களைத் தொடர்புகொள்ளுங்கள்.</p>
-  <p style="margin-top:22px">
-    <a class="btn" href="#products">மலர் வகைகளைப் பாருங்கள்</a>
-  </p>
-</div>
+  <nav aria-label="Main navigation">
+    <a href="#home">முகப்பு</a>
+    <a href="#collections">மலர் தொகுப்புகள்</a>
+    <a href="#about">எங்களைப் பற்றி</a>
+    <a href="#order">ஆர்டர்</a>
+    <a href="#contact">தொடர்பு</a>
+  </nav>
 
-<section id="products">
-  <div class="section-title">
-    <h2>எங்கள் மலர் தொகுப்புகள்</h2>
-    <p class="muted">விலையை WhatsApp-ல் கேட்டுத் தெரிந்துகொள்ளலாம்.</p>
-  </div>
+  <main>
+    <section class="hero">
+      <div class="eyebrow">ELEGANCE IN EVERY PETAL</div>
+      <h2>Flowers Made<br>With Love</h2>
+      <p>உங்கள் வாழ்வின் அழகிய தருணங்களுக்கு நேர்த்தியான மலர் மாலைகள் மற்றும் சிறப்பான மலர் அலங்காரங்கள்.</p>
+      <a class="btn btn-gold" href="#collections">எங்கள் சேவைகள்</a>
+      <a class="btn btn-outline" href="#order">ஆர்டர் செய்ய</a>
+    </section>
 
-  <div class="grid">
-    <article class="card">
-      <img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=650&q=80" alt="திருமண மலர் அலங்காரம்" loading="lazy">
-      <div class="card-content">
-        <h3>திருமண மாலை</h3>
-        <p class="muted">மணமக்களுக்கான பிரத்யேக மாலைகள்.</p>
-        <button onclick="chooseProduct('திருமண மாலை')">விலை கேட்க / ஆர்டர்</button>
+    <section id="collections">
+      <div class="section-head">
+        <div class="eyebrow">OUR COLLECTIONS</div>
+        <h2>எங்கள் மலர் சேவைகள்</h2>
+        <p>ஒவ்வொரு நிகழ்வுக்கும் தனித்துவமான அழகு</p>
       </div>
-    </article>
 
-    <article class="card">
-      <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=650&q=80" alt="வண்ண மலர்கள்" loading="lazy">
-      <div class="card-content">
-        <h3>நிச்சயதார்த்த மாலை</h3>
-        <p class="muted">ரோஜா மற்றும் வண்ண மலர் வடிவமைப்புகள்.</p>
-        <button onclick="chooseProduct('நிச்சயதார்த்த மாலை')">விலை கேட்க / ஆர்டர்</button>
+      <div class="products">
+        <article class="product">
+          <img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=800&q=80"
+               alt="மாதிரி திருமண மலர் அலங்காரம்" loading="lazy">
+          <div class="product-body">
+            <h3>திருமண மாலைகள்</h3>
+            <p>மணமக்களுக்கான அழகிய மலர் மாலைகள்.</p>
+            <div class="price-note">விலைக்கு WhatsApp செய்யுங்கள்</div>
+            <a class="btn btn-gold" href="#order" data-product="திருமண மாலைகள்">ஆர்டர் செய்ய</a>
+          </div>
+        </article>
+
+        <article class="product">
+          <img src="https://images.unsplash.com/photo-1494972308805-463bc619d34e?auto=format&fit=crop&w=800&q=80"
+               alt="மாதிரி வண்ண மலர்கள்" loading="lazy">
+          <div class="product-body">
+            <h3>நிச்சயதார்த்த மாலைகள்</h3>
+            <p>உங்கள் விழாவிற்கேற்ற வண்ணமயமான வடிவமைப்புகள்.</p>
+            <div class="price-note">விலைக்கு WhatsApp செய்யுங்கள்</div>
+            <a class="btn btn-gold" href="#order" data-product="நிச்சயதார்த்த மாலைகள்">ஆர்டர் செய்ய</a>
+          </div>
+        </article>
+
+        <article class="product">
+          <img src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?auto=format&fit=crop&w=800&q=80"
+               alt="மாதிரி புதிய மலர்கள்" loading="lazy">
+          <div class="product-body">
+            <h3>மல்லிகை & பூச்சரங்கள்</h3>
+            <p>தினசரி தேவைகள் மற்றும் விசேஷங்களுக்கான பூக்கள்.</p>
+            <div class="price-note">விலைக்கு WhatsApp செய்யுங்கள்</div>
+            <a class="btn btn-gold" href="#order" data-product="மல்லிகை & பூச்சரங்கள்">ஆர்டர் செய்ய</a>
+          </div>
+        </article>
+
+        <article class="product">
+          <img src="https://images.unsplash.com/photo-1508610048659-a06b669e3321?auto=format&fit=crop&w=800&q=80"
+               alt="மாதிரி மலர் அலங்காரம்" loading="lazy">
+          <div class="product-body">
+            <h3>வளைகாப்பு & அலங்காரம்</h3>
+            <p>வளைகாப்பு, வீட்டு விழா மற்றும் கோவில் நிகழ்ச்சிகள்.</p>
+            <div class="price-note">விலைக்கு WhatsApp செய்யுங்கள்</div>
+            <a class="btn btn-gold" href="#order" data-product="வளைகாப்பு & மலர் அலங்காரம்">ஆர்டர் செய்ய</a>
+          </div>
+        </article>
       </div>
-    </article>
 
-    <article class="card">
-      <img src="https://images.unsplash.com/photo-1563241527-3004b7be0ffd?auto=format&fit=crop&w=650&q=80" alt="புதிய பூக்கள்" loading="lazy">
-      <div class="card-content">
-        <h3>மல்லிகை & பூச்சரம்</h3>
-        <p class="muted">தினசரி மற்றும் விசேஷங்களுக்கான பூக்கள்.</p>
-        <button onclick="chooseProduct('மல்லிகை மற்றும் பூச்சரம்')">விலை கேட்க / ஆர்டர்</button>
+      <p style="text-align:center;font-size:12px;color:#786970;margin-top:20px">
+        *புகைப்படங்கள் மாதிரி படங்கள். உண்மையான மலர்கள் கிடைப்பதை WhatsApp-ல் உறுதிப்படுத்தவும்.
+      </p>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about-inner">
+        <div class="eyebrow">OUR STORY</div>
+        <h2>மலர்களில் உங்கள் மகிழ்ச்சி</h2>
+        <p>Kanagavalli Flower Shop-ல் உங்கள் மகிழ்ச்சியான தருணங்களை மலர்களால் அழகாக்குகிறோம். உங்கள் விருப்பத்திற்கேற்ற மாலைகள், பூச்சரங்கள் மற்றும் மலர் அலங்காரங்களைப் பற்றி எங்களிடம் கேளுங்கள்.</p>
+        <div class="chips">
+          <span class="chip">திருமணம்</span>
+          <span class="chip">நிச்சயதார்த்தம்</span>
+          <span class="chip">வளைகாப்பு</span>
+          <span class="chip">கோவில் திருவிழா</span>
+          <span class="chip">கிரகப்பிரவேசம்</span>
+          <span class="chip">மலர் அலங்காரம்</span>
+        </div>
       </div>
-    </article>
+    </section>
 
-    <article class="card">
-      <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=650&q=80" alt="மலர் அலங்காரம்" loading="lazy">
-      <div class="card-content">
-        <h3>வளைகாப்பு / அலங்காரம்</h3>
-        <p class="muted">வளைகாப்பு, கோவில் மற்றும் வீட்டு விழாக்கள்.</p>
-        <button onclick="chooseProduct('வளைகாப்பு மற்றும் மலர் அலங்காரம்')">விலை கேட்க / ஆர்டர்</button>
+    <section class="order-section" id="order">
+      <div class="section-head">
+        <div class="eyebrow">WHATSAPP ORDER</div>
+        <h2>உங்கள் ஆர்டரை பதிவு செய்யுங்கள்</h2>
+        <p>விலையை WhatsApp-ல் கேட்டு ஆர்டர் விவரங்களை அனுப்புங்கள்.</p>
       </div>
-    </article>
 
-    <article class="card">
-      <img src="https://images.unsplash.com/photo-1494972308805-463bc619d34e?auto=format&fit=crop&w=650&q=80" alt="ரோஜா மலர்கள்" loading="lazy">
-      <div class="card-content">
-        <h3>ரோஜா மாலை</h3>
-        <p class="muted">உங்கள் விருப்பத்திற்கு ஏற்ற மலர் மாலைகள்.</p>
-        <button onclick="chooseProduct('ரோஜா மாலை')">விலை கேட்க / ஆர்டர்</button>
-      </div>
-    </article>
+      <form class="order-form" id="orderForm">
+        <label for="customer">உங்கள் பெயர் *</label>
+        <input id="customer" required maxlength="80" placeholder="பெயரை உள்ளிடவும்">
 
-    <article class="card">
-      <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=650&q=80" alt="பூக்களால் அலங்கரிக்கப்பட்ட இடம்" loading="lazy">
-      <div class="card-content">
-        <h3>நிகழ்ச்சி அலங்காரம்</h3>
-        <p class="muted">கிரகப்பிரவேசம் மற்றும் கோவில் விழாக்கள்.</p>
-        <button onclick="chooseProduct('நிகழ்ச்சி மலர் அலங்காரம்')">விலை கேட்க / ஆர்டர்</button>
-      </div>
-    </article>
-  </div>
-</section>
+        <label for="product">தேவையான பொருள் *</label>
+        <select id="product" required>
+          <option value="">பொருளைத் தேர்வு செய்யவும்</option>
+          <option>திருமண மாலைகள்</option>
+          <option>நிச்சயதார்த்த மாலைகள்</option>
+          <option>மல்லிகை & பூச்சரங்கள்</option>
+          <option>வளைகாப்பு & மலர் அலங்காரம்</option>
+          <option>ரோஜா மாலை</option>
+          <option>மற்ற மலர் சேவைகள்</option>
+        </select>
 
-<section id="order">
-  <h2 class="section-title">WhatsApp Order Form</h2>
-  <p class="muted" style="text-align:center">
-    விவரங்களை நிரப்பி WhatsApp மூலம் அனுப்புங்கள்.
-  </p>
+        <label for="quantity">அளவு / எண்ணிக்கை *</label>
+        <input id="quantity" required maxlength="100" placeholder="உதா: 2 மாலைகள்">
 
-  <form id="orderForm">
-    <label for="product">மலர் வகை *</label>
-    <select id="product" required>
-      <option value="">மலர் வகையைத் தேர்ந்தெடுக்கவும்</option>
-      <option>திருமண மாலை</option>
-      <option>நிச்சயதார்த்த மாலை</option>
-      <option>மல்லிகை மற்றும் பூச்சரம்</option>
-      <option>வளைகாப்பு மற்றும் மலர் அலங்காரம்</option>
-      <option>ரோஜா மாலை</option>
-      <option>நிகழ்ச்சி மலர் அலங்காரம்</option>
-      <option>மற்றவை</option>
-    </select>
+        <label for="date">தேவையான தேதி *</label>
+        <input id="date" type="date" required>
 
-    <label for="qty">Quantity / எண்ணிக்கை *</label>
-    <input id="qty" type="number" min="1" max="500" value="1" required>
+        <label for="method">பெறும் முறை *</label>
+        <select id="method" required>
+          <option value="">தேர்வு செய்யவும்</option>
+          <option>கடையில் வாங்குதல் (Store Pickup)</option>
+          <option>Home Delivery</option>
+        </select>
 
-    <label for="date">தேவையான தேதி</label>
-    <input id="date" type="date">
+        <label for="address">Delivery முகவரி / பகுதி</label>
+        <input id="address" maxlength="200" placeholder="Home delivery என்றால் முகவரி">
 
-    <label>பெறும் முறை *</label>
-    <label class="radio-label">
-      <input type="radio" name="delivery" value="கடையில் வந்து வாங்குதல்" checked>
-      கடையில் வாங்குதல்
-    </label>
-    <label class="radio-label">
-      <input type="radio" name="delivery" value="Home delivery">
-      Home delivery
-    </label>
+        <label for="notes">கூடுதல் விவரங்கள்</label>
+        <textarea id="notes" maxlength="500" placeholder="நிறம், வடிவமைப்பு அல்லது வேறு தேவைகள்"></textarea>
 
-    <label for="area">Delivery முகவரி / பகுதி (தேவைப்பட்டால்)</label>
-    <input id="area" type="text" placeholder="ஊர் அல்லது பகுதி">
+        <button class="btn btn-gold" type="submit">WhatsApp-ல் ஆர்டர் விவரங்களை அனுப்புங்கள்</button>
+        <p style="font-size:12px;color:#786970">
+          இந்தப் படிவம் WhatsApp-ல் செய்தியை உருவாக்கும். ஆர்டர் உறுதி மற்றும் விலை கடையுடன் பேசித் தீர்மானிக்கப்படும்.
+        </p>
+      </form>
+    </section>
 
-    <label for="customer">உங்கள் பெயர்</label>
-    <input id="customer" type="text" maxlength="80" placeholder="பெயர்">
+    <section class="contact" id="contact">
+      <div class="eyebrow">LET'S MAKE IT BEAUTIFUL</div>
+      <h2>உங்கள் விழாவை அழகாக்குவோம்</h2>
+      <p>📍 Palamedu, Madurai, Tamil Nadu</p>
+      <p>🛍️ Store Pickup & Home Delivery</p>
+      <a class="btn btn-gold" id="contactWhatsApp" href="#order">WhatsApp மூலம் தொடர்புகொள்ள</a>
+      <p style="margin-top:20px">
+        <a href="https://www.instagram.com/kanagavalli_flower_shop?fqnt=MWYxajNmbmZ2cmhndw==" target="_blank" rel="noopener noreferrer">Instagram-ல் எங்களைப் பின்தொடருங்கள் ↗</a>
+      </p>
+    </section>
+  </main>
 
-    <label for="details">கூடுதல் விவரங்கள்</label>
-    <textarea id="details" rows="3" maxlength="500" placeholder="நிறம், அளவு அல்லது விருப்பமான வடிவமைப்பு"></textarea>
+  <footer>
+    <div style="color:var(--gold);font-family:Georgia,serif;font-size:19px">
+      ✿ KANAGAVALLI ✿
+    </div>
+    <div>FLOWER SHOP</div>
+    <p>Presented by JKR GROUPS</p>
+    <p>© <span id="year"></span> Kanagavalli Flower Shop</p>
+  </footer>
 
-    <p class="note">விலை மற்றும் delivery charge WhatsApp-ல் உறுதி செய்யப்படும். இது order request மட்டுமே; order உறுதி செய்யப்பட்டதாகாது.</p>
+  <a class="float-wa" id="floatWhatsApp" href="#order" aria-label="WhatsApp order">WhatsApp ✆</a>
 
-    <button class="full" type="submit">WhatsApp-ல் விலை கேட்க / ஆர்டர் அனுப்ப</button>
-  </form>
-</section>
+  <script>
+    // IMPORTANT: ஏற்கெனவே வேலை செய்யும் உங்கள் WhatsApp எண்ணை இங்கே இடவும்.
+    // இந்திய எண் வடிவம்: 91 + 10 இலக்க எண்; +, spaces, hyphens வேண்டாம்.
+    const WHATSAPP_NUMBER = "91XXXXXXXXXX";
 
-<section id="contact" style="text-align:center">
-  <h2>Kanagavalli Flower Shop</h2>
-  <p>உங்கள் விசேஷத்தை மலர்களால் அழகாக்குவோம்.</p>
-  <p class="muted">Order மற்றும் விலை விவரங்களுக்கு WhatsApp-ல் தொடர்புகொள்ளுங்கள்.</p>
-</section>
+    function openWhatsApp(message) {
+      if (!/^91\d{10}$/.test(WHATSAPP_NUMBER)) {
+        alert("index.html-ல் உங்கள் சரியான WhatsApp எண்ணைச் சேர்க்கவும்.");
+        return;
+      }
+      const url = "https://wa.me/" + WHATSAPP_NUMBER +
+        "?text=" + encodeURIComponent(message);
+      window.open(url, "_blank", "noopener,noreferrer");
+    }
 
-<footer>
-  <strong>✿ KANAGAVALLI FLOWER SHOP ✿</strong>
-  <p>Presented by JKR GROUPS</p>
-  <p>© 2026 Kanagavalli Flower Shop</p>
-</footer>
+    document.querySelectorAll("[data-product]").forEach(function (button) {
+      button.addEventListener("click", function () {
+        document.getElementById("product").value = button.dataset.product;
+      });
+    });
 
-<script>
-/*
-  கீழே உள்ள 917373329920-ஐ உங்கள் WhatsApp
-  எண்ணால் மாற்றுங்கள். +, spaces, hyphens வேண்டாம்.
-  உதாரணம்: 919876543210
-*/
-const WHATSAPP_NUMBER = "917373329920";
+    document.getElementById("orderForm").addEventListener("submit", function (event) {
+      event.preventDefault();
 
-function chooseProduct(name) {
-  document.getElementById("product").value = name;
-  document.getElementById("order").scrollIntoView({behavior:"smooth"});
-}
+      const customer = document.getElementById("customer").value.trim();
+      const product = document.getElementById("product").value;
+      const quantity = document.getElementById("quantity").value.trim();
+      const date = document.getElementById("date").value;
+      const method = document.getElementById("method").value;
+      const address = document.getElementById("address").value.trim();
+      const notes = document.getElementById("notes").value.trim();
 
-document.getElementById("orderForm").addEventListener("submit", function(e) {
-  e.preventDefault();
+      if (method === "Home Delivery" && !address) {
+        alert("Home Delivery-க்கு உங்கள் முகவரி அல்லது பகுதியை உள்ளிடவும்.");
+        return;
+      }
 
-  if (!/^[1-9]\d{9,14}$/.test(7373329920)) {
-    alert("முதலில் website code-ல் உங்கள் WhatsApp எண்ணை அமைக்கவும்.");
-    return;
-  }
+      const message =
+        "வணக்கம் Kanagavalli Flower Shop! 🌸\n\n" +
+        "புதிய ஆர்டர் விசாரணை\n" +
+        "பெயர்: " + customer + "\n" +
+        "பொருள்: " + product + "\n" +
+        "அளவு: " + quantity + "\n" +
+        "தேதி: " + date + "\n" +
+        "பெறும் முறை: " + method + "\n" +
+        "முகவரி/பகுதி: " + (address || "பொருந்தாது") + "\n" +
+        "கூடுதல் விவரங்கள்: " + (notes || "இல்லை") + "\n\n" +
+        "விலை மற்றும் கிடைக்கும் நிலையைத் தெரிவிக்கவும். நன்றி!";
 
-  const product = document.getElementById("product").value;
-  const qty = document.getElementById("qty").value;
-  const date = document.getElementById("date").value || "இன்னும் குறிப்பிடவில்லை";
-  const delivery = document.querySelector('input[name="delivery"]:checked').value;
-  const area = document.getElementById("area").value || "குறிப்பிடவில்லை";
-  const customer = document.getElementById("customer").value || "குறிப்பிடவில்லை";
-  const details = document.getElementById("details").value || "இல்லை";
+      openWhatsApp(message);
+    });
 
-  const message =
-`வணக்கம் Kanagavalli Flower Shop!
+    document.getElementById("7373329920").addEventListener("click", function (event) {
+      event.preventDefault();
+      openWhatsApp("வணக்கம் Kanagavalli Flower Shop! மலர் சேவைகள் மற்றும் விலை விவரங்கள் வேண்டும்.");
+    });
 
-எனக்கு விலை மற்றும் ஆர்டர் விவரங்கள் வேண்டும்.
+    document.getElementById("7373329920").addEventListener("click", function (event) {
+      event.preventDefault();
+      openWhatsApp("வணக்கம் Kanagavalli Flower Shop! மலர் சேவைகள் மற்றும் விலை விவரங்கள் வேண்டும்.");
+    });
 
-Product: ${product}
-Quantity: ${qty}
-தேவையான தேதி: ${date}
-பெறும் முறை: ${delivery}
-பகுதி / முகவரி: ${area}
-பெயர்: ${customer}
-கூடுதல் விவரங்கள்: ${details}
+    document.getElementById("year").textContent = new Date().getFullYear();
 
-தயவுசெய்து விலை மற்றும் கிடைக்கும் தன்மையைத் தெரிவிக்கவும்.`;
-
-  const url = "https://wa.me/" + 7373329920 + "?text=" + encodeURIComponent(message);
-  window.open(url, "_blank", "noopener");
-});
-</script>
-
+    // பழைய தேதிகளைத் தேர்வு செய்வதைத் தடுக்கிறது.
+    const dateInput = document.getElementById("date");
+    const today = new Date();
+    const localToday = today.getFullYear() + "-" +
+      String(today.getMonth() + 1).padStart(2, "0") + "-" +
+      String(today.getDate()).padStart(2, "0");
+    dateInput.min = localToday;
+  </script>
 </body>
 </html>
