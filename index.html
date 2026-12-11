@@ -424,11 +424,6 @@ function openWhatsApp(message) {
   window.open(url, "_blank");
 }
 
-      const url = "https://wa.me/" + WHATSAPP_NUMBER +
-        "?text=" + encodeURIComponent(message);
-      window.open(url, "_blank", "noopener,noreferrer");
-    }
-
     document.querySelectorAll("[data-product]").forEach(function (button) {
       button.addEventListener("click", function () {
         document.getElementById("product").value = button.dataset.product;
