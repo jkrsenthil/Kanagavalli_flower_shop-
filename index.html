@@ -1,0 +1,332 @@
+
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#4b1835">
+
+  <title>Kanagavalli Flower Shop | Fresh Flowers & Garlands</title>
+
+  <meta name="description"
+    content="Kanagavalli Flower Shop - திருமண மாலைகள், மல்லிகை பூ, பூ அலங்காரம் மற்றும் அனைத்து விசேஷங்களுக்கும் மலர் சேவைகள்.">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, "Noto Sans Tamil", sans-serif;
+      background: #fffaf2;
+      color: #34251f;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #4b1835;
+      color: #fff5d9;
+      text-align: center;
+      padding: 25px 15px;
+    }
+
+    .logo {
+      font-size: 14px;
+      letter-spacing: 4px;
+      color: #e9c77b;
+    }
+
+    header h1 {
+      font-size: clamp(25px, 6vw, 38px);
+      margin: 5px 0;
+    }
+
+    header p {
+      font-size: 14px;
+      color: #f6dfb0;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 18px;
+      padding: 12px;
+      background: #fff1d4;
+    }
+
+    nav a {
+      color: #4b1835;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    .hero {
+      min-height: 430px;
+      padding: 65px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+      background:
+        linear-gradient(
+          rgba(50, 15, 34, 0.60),
+          rgba(50, 15, 34, 0.72)
+        ),
+        url("https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1400&q=85")
+        center/cover;
+    }
+
+    .hero h2 {
+      font-size: clamp(30px, 7vw, 48px);
+      max-width: 700px;
+      line-height: 1.25;
+    }
+
+    .hero p {
+      margin: 18px 0 25px;
+      max-width: 550px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 24px;
+      border-radius: 30px;
+      background: #e8c16b;
+      color: #39152a;
+      font-weight: bold;
+      text-decoration: none;
+      margin: 5px;
+    }
+
+    .btn:hover {
+      background: #f7d991;
+    }
+
+    section {
+      padding: 45px 18px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .section-title {
+      text-align: center;
+      color: #6b2346;
+      font-size: 28px;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      text-align: center;
+      color: #78665b;
+      margin-bottom: 28px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(
+        auto-fit, minmax(min(100%, 230px), 1fr)
+      );
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 5px 18px #4b183510;
+      border: 1px solid #f0e2ce;
+    }
+
+    .card img {
+      width: 100%;
+      height: 205px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .card-content {
+      padding: 18px;
+    }
+
+    .card h3 {
+      color: #6b2346;
+      margin-bottom: 6px;
+    }
+
+    .about {
+      background: #f7eddc;
+      max-width: none;
+      text-align: center;
+    }
+
+    .about-inner {
+      max-width: 750px;
+      margin: auto;
+    }
+
+    .contact {
+      text-align: center;
+    }
+
+    footer {
+      background: #4b1835;
+      color: #fff5d9;
+      text-align: center;
+      padding: 25px 15px;
+      font-size: 13px;
+    }
+
+    .whatsapp-float {
+      position: fixed;
+      right: 16px;
+      bottom: 18px;
+      z-index: 10;
+      background: #168c51;
+      color: white;
+      padding: 12px 18px;
+      border-radius: 35px;
+      text-decoration: none;
+      font-weight: bold;
+      box-shadow: 0 4px 15px #0003;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">JKR GROUPS PRESENTS</div>
+    <h1>🌸 KANAGAVALLI</h1>
+    <p>FLOWER SHOP</p>
+    <p>மலர்களின் மணம்... உங்கள் விழாவின் மகிழ்ச்சி!</p>
+  </header>
+
+  <nav>
+    <a href="#home">முகப்பு</a>
+    <a href="#services">எங்கள் சேவைகள்</a>
+    <a href="#about">எங்களைப் பற்றி</a>
+    <a href="#contact">தொடர்புக்கு</a>
+  </nav>
+
+  <main>
+    <div class="hero" id="home">
+      <h2>Every Flower Tells a Beautiful Story</h2>
+      <p>
+        திருமணம், நிச்சயதார்த்தம், கோவில் திருவிழா
+        மற்றும் அனைத்து சுப நிகழ்ச்சிகளுக்கும்
+        அழகிய மலர் மாலைகள் மற்றும் அலங்காரங்கள்.
+      </p>
+      <a class="btn"
+         href="#services">எங்கள் சேவைகள்</a>
+      <a class="btn"
+         href="https://wa.me/91XXXXXXXXXX?text=Vanakkam%2C%20Flower%20order%20seiya%20vendum"
+         target="_blank"
+         rel="noopener">WhatsApp Order</a>
+    </div>
+
+    <section id="services">
+      <h2 class="section-title">எங்கள் மலர் சேவைகள்</h2>
+      <p class="subtitle">
+        உங்கள் ஒவ்வொரு விசேஷத்திற்கும் அழகிய மலர் அலங்காரம்
+      </p>
+
+      <div class="grid">
+
+        <article class="card">
+          <img
+            src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=700&q=80"
+            alt="Wedding flower decoration">
+          <div class="card-content">
+            <h3>💐 திருமண மாலைகள்</h3>
+            <p>மணமகன் மற்றும் மணமகளுக்கான அழகிய திருமண மாலைகள்.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img
+            src="https://images.unsplash.com/photo-1494972308805-463bc619d34e?auto=format&fit=crop&w=700&q=80"
+            alt="Fresh roses">
+          <div class="card-content">
+            <h3>🌹 நிச்சயதார்த்த மாலைகள்</h3>
+            <p>வண்ணமயமான ரோஜா மற்றும் சிறப்பு மலர் மாலைகள்.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img
+            src="https://images.unsplash.com/photo-1563241527-3004b7be0ffd?auto=format&fit=crop&w=700&q=80"
+            alt="Fresh flower arrangement">
+          <div class="card-content">
+            <h3>🌼 மல்லிகை மற்றும் பூக்கள்</h3>
+            <p>புதிய பூக்கள், பூச்சரங்கள் மற்றும் தினசரி மலர் தேவைகள்.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img
+            src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=700&q=80"
+            alt="Wedding event decoration">
+          <div class="card-content">
+            <h3>🌺 பூ அலங்காரம்</h3>
+            <p>திருமணம், வீட்டு விழா மற்றும் நிகழ்ச்சிகளுக்கான மலர் அலங்காரம்.</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about-inner">
+        <h2 class="section-title">எங்களைப் பற்றி</h2>
+        <p>
+          Kanagavalli Flower Shop-ல் உங்கள் மகிழ்ச்சியான
+          தருணங்களை மலர்களால் அழகாக்குகிறோம்.
+          தரமான பூக்கள், அழகிய வடிவமைப்பு மற்றும்
+          உங்கள் தேவைக்கேற்ற மாலைகள் எங்கள் சிறப்பு.
+        </p>
+        <p style="margin-top: 12px;">
+          திருமணம் • நிச்சயதார்த்தம் • வளைகாப்பு •
+          கோவில் திருவிழா • கிரகப்பிரவேசம்
+        </p>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2 class="section-title">உங்கள் ஆர்டரை இன்றே பதிவு செய்யுங்கள்</h2>
+      <p class="subtitle">
+        உங்கள் விழாவிற்கு ஏற்ற மலர் மாலைகளைப் பற்றி
+        WhatsApp-ல் கேட்டுத் தெரிந்துகொள்ளுங்கள்.
+      </p>
+      <a class="btn"
+         href="https://wa.me/917373329920?text=Vanakkam%2C%20Kanagavalli%20Flower%20Shop%20order"
+         target="_blank"
+         rel="noopener">📱 WhatsApp-ல் தொடர்புகொள்ள</a>
+    </section>
+  </main>
+
+  <a class="whatsapp-float"
+     href="https://wa.me/917373329920"
+     target="_blank"
+     rel="noopener"
+     aria-label="WhatsApp-ல் தொடர்புகொள்ள">
+    WhatsApp
+  </a>
+
+  <footer>
+    <p>🌸 KANAGAVALLI FLOWER SHOP 🌸</p>
+    <p>Presented by JKR GROUPS</p>
+    <p>© 2026 Kanagavalli Flower Shop. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
